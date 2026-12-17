@@ -1,0 +1,7 @@
+[
+  "sports_score_analyzer/tests/test_sports_score_analyzer.py::test_bulk_import_exports_and_charts",
+  "sports_score_analyzer/tests/test_sports_score_analyzer.py::test_defensive_validation_rejects_invalid_inputs",
+  "sports_score_analyzer/tests/test_sports_score_analyzer.py::test_seeded_dataset_has_30_to_50_records",
+  "sports_score_analyzer/tests/test_sports_score_analyzer.py::test_standings_query_summary_and_warnings",
+  "sports_score_analyzer/tests/test_sports_score_analyzer.py::test_storage_persistence_and_corruption_recovery"
+]
